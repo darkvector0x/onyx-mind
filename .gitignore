@@ -1,0 +1,35 @@
+# Local model files and generated packages
+*.gguf
+*.apk
+*.aab
+*.zip
+
+# Android and Gradle build outputs
+build/
+**/build/
+.gradle/
+.cxx/
+.externalNativeBuild/
+captures/
+app/release/
+
+# Local IDE and SDK configuration
+local.properties
+.idea/
+.vscode/
+*.iml
+
+# Temporary files and logs
+*.tmp
+*.temp
+*.part
+*.log
+.DS_Store
+
+# Signing material and local secrets
+*.jks
+*.keystore
+*.p12
+*.pfx
+.env
+.env.*
