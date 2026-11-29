@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "verifiedAt": "2026-11-29",
+  "models": [
+    {
+      "modelId": "qwen25_15b_q4km",
+      "repository": "mradermacher/Qwen2.5-1.5B-Instruct-abliterated-GGUF",
+      "revision": "36d335ab94cb641e885c327f110600342663eee2",
+      "fileName": "Qwen2.5-1.5B-Instruct-abliterated.Q4_K_M.gguf",
+      "downloadUrl": "https://huggingface.co/mradermacher/Qwen2.5-1.5B-Instruct-abliterated-GGUF/resolve/36d335ab94cb641e885c327f110600342663eee2/Qwen2.5-1.5B-Instruct-abliterated.Q4_K_M.gguf",
+      "expectedBytes": 986049088,
+      "sha256": "59aa9f44bde5349dbe292d7024d197db605f422b8baf65f3246a59abbde4e8e9",
+      "sourceUrl": "https://huggingface.co/mradermacher/Qwen2.5-1.5B-Instruct-abliterated-GGUF",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://huggingface.co/huihui-ai/Qwen2.5-1.5B-Instruct-abliterated/blob/main/LICENSE",
+      "architecture": "qwen2"
+    },
+    {
+      "modelId": "huihui_qwen3_4b_q4km",
+      "repository": "mradermacher/Huihui-Qwen3-4B-Instruct-2507-abliterated-GGUF",
+      "revision": "c9e90669eeb205d5af35c28a3e9983fc9293c2ec",
+      "fileName": "Huihui-Qwen3-4B-Instruct-2507-abliterated.Q4_K_M.gguf",
+      "downloadUrl": "https://huggingface.co/mradermacher/Huihui-Qwen3-4B-Instruct-2507-abliterated-GGUF/resolve/c9e90669eeb205d5af35c28a3e9983fc9293c2ec/Huihui-Qwen3-4B-Instruct-2507-abliterated.Q4_K_M.gguf",
+      "expectedBytes": 2497281312,
+      "sha256": "b1324e2f1bd2e0610d591f54f93e38d90b187f69d1f215f4cace349eade678d7",
+      "sourceUrl": "https://huggingface.co/mradermacher/Huihui-Qwen3-4B-Instruct-2507-abliterated-GGUF",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/main/LICENSE",
+      "architecture": "qwen3"
+    },
+    {
+      "modelId": "qwen_sealion_4b_vl_q4km",
+      "repository": "mradermacher/Qwen-SEA-LION-v4-4B-VL-Magic_decensored-GGUF",
+      "revision": "421e3f65afa5626e1bb6e1222e8d106a922041d5",
+      "fileName": "Qwen-SEA-LION-v4-4B-VL-Magic_decensored.Q4_K_M.gguf",
+      "downloadUrl": "https://huggingface.co/mradermacher/Qwen-SEA-LION-v4-4B-VL-Magic_decensored-GGUF/resolve/421e3f65afa5626e1bb6e1222e8d106a922041d5/Qwen-SEA-LION-v4-4B-VL-Magic_decensored.Q4_K_M.gguf",
+      "expectedBytes": 2497282752,
+      "sha256": "db088a74af0bc8bacf76daaaeb2523793aa219f06d5a37648889ce877c364f36",
+      "sourceUrl": "https://huggingface.co/mradermacher/Qwen-SEA-LION-v4-4B-VL-Magic_decensored-GGUF",
+      "license": null,
+      "licenseUrl": null,
+      "licenseNote": "The quantized derivative has no explicit license in its repository metadata. Complete legal license review before public release.",
+      "architecture": "qwen3vl"
+    }
+  ]
+}
